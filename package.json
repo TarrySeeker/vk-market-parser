@@ -1,0 +1,16 @@
+{
+  "name": "vk-market-parser",
+  "version": "1.0.0",
+  "description": "Парсер каталогов ВК Маркета: товары, подборки и фото через анонимный токен витрины",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright-core": "^1.62.1"
+  }
+}
